@@ -245,7 +245,7 @@ pub(super) fn deserialize(
                                 // Visit remaining keys, looking for duplicates.
                                 #visit_remaining_keys
                             }
-                            // There is no second key; might be okay if the we have a unit variant.
+                            // There is no second key; might be okay if we have a unit variant.
                             _serde::#private::None => #missing_content
                         }
                     }
